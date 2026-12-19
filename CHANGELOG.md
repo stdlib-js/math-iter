@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-08)
+## Unreleased (2026-12-19)
 
 <section class="commits">
 
@@ -12,6 +12,12 @@
 
 <details>
 
+-   [`59896a8`](https://github.com/stdlib-js/stdlib/commit/59896a8eb837f3830751da31c71b84725f26edd6) - **docs:** update related packages sections [(#17587)](https://github.com/stdlib-js/stdlib/pull/17587) _(by stdlib-bot)_
+-   [`2b4ba0b`](https://github.com/stdlib-js/stdlib/commit/2b4ba0baa5c524bff8de7d3836a8d13e4bc72c3c) - **docs:** update related packages sections [(#17553)](https://github.com/stdlib-js/stdlib/pull/17553) _(by stdlib-bot)_
+-   [`f8cf827`](https://github.com/stdlib-js/stdlib/commit/f8cf8277cee3ed114cdd4827d13c905949ad2c79) - **docs:** update description [(#17330)](https://github.com/stdlib-js/stdlib/pull/17330) _(by stdlib-bot)_
+-   [`92318cc`](https://github.com/stdlib-js/stdlib/commit/92318cc16112b019467c64e778e988a827884a34) - **docs:** update namespace table of contents [(#17336)](https://github.com/stdlib-js/stdlib/pull/17336) _(by stdlib-bot)_
+-   [`94f3fc9`](https://github.com/stdlib-js/stdlib/commit/94f3fc931845d71adcd95a1a54109cebce7f4168) - **docs:** fix description [(#17329)](https://github.com/stdlib-js/stdlib/pull/17329) _(by stdlib-bot)_
+-   [`85509d6`](https://github.com/stdlib-js/stdlib/commit/85509d62074b8044a71be25c6776efe248bc4052) - **docs:** clean-up [(#12473)](https://github.com/stdlib-js/stdlib/pull/12473) _(by Philipp Burckhardt)_
 -   [`7bf6853`](https://github.com/stdlib-js/stdlib/commit/7bf68530dd12fe22f2ec82d68e1f9a591ab042c0) - **chore:** clean-up [(#16303)](https://github.com/stdlib-js/stdlib/pull/16303) _(by Philipp Burckhardt)_
 -   [`3afa371`](https://github.com/stdlib-js/stdlib/commit/3afa37120e0f463f15e23e3f1be97477ed2d549f) - **test:** migrate `math/iter/utils/continued-fraction` to ULP-based assertions [(#15621)](https://github.com/stdlib-js/stdlib/pull/15621) _(by Athan Reines)_
 -   [`8da0d15`](https://github.com/stdlib-js/stdlib/commit/8da0d154e408d6cd6b3381341173e8c41eac7e59) - **chore:** clean-up [(#15455)](https://github.com/stdlib-js/stdlib/pull/15455) _(by Philipp Burckhardt)_
